@@ -3,4 +3,5 @@ Solutions for the math problems in ProjectEuler in python, explanation is also g
 
 ## Problems Completed
 - [x] Problem 1: Multiples of 3 or 5
+- [x] Problem 2: Even Fibonacci Numbers
 
