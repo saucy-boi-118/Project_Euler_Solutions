@@ -1,3 +1,4 @@
+# Solved on the day of July 24th 2026
 def Get_Sum_Of_Multiples(number:int):
     multiples:tuple(int,int) = (3,5) # Define the multiples
     
